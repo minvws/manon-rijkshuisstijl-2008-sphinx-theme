@@ -11,3 +11,15 @@ path = ["static/img/ro-logo.svg", "static/img/ro-logo-full.svg"]
 precedence = "override"
 SPDX-FileCopyrightText = "© Ministry of General Affairs of the Netherlands"
 SPDX-License-Identifier = "LicenseRef-Rijkshuisstijl"
+
+# Third-party files copied from @minvws/manon-themes at build time (git-ignored,
+# but shipped in the Python package).
+[[annotations]]
+path = [
+  "src/sphinx_rijkshuisstijl_2008/theme/sphinx_rijkshuisstijl_2008/static/assets/RO-*",
+  "src/sphinx_rijkshuisstijl_2008/theme/sphinx_rijkshuisstijl_2008/static/assets/ro-icons-*",
+  "src/sphinx_rijkshuisstijl_2008/theme/sphinx_rijkshuisstijl_2008/static/img/icons/ro/**",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "© Ministry of General Affairs of the Netherlands"
+SPDX-License-Identifier = "LicenseRef-Rijkshuisstijl"
